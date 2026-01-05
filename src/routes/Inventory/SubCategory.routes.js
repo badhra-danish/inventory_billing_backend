@@ -1,0 +1,14 @@
+const SubCategoryController = require("../../controllers/Inventory/SubCategoryController");
+const express = require("express");
+const { route } = require("./Category.routes");
+const router = express.Router();
+
+router.post("/create", SubCategoryController.createSubcategory);
+router.put("/update/:subCategoryID", SubCategoryController.updateSubcategory);
+router.delete(
+  "/delete/:subCategoryID",
+  SubCategoryController.deleteSubCategory
+);
+router.get("/getSubCategoryPage", SubCategoryController.getSubCategoryPage);
+
+module.exports = router;

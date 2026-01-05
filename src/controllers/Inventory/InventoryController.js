@@ -36,11 +36,11 @@ exports.deleteCategory = async (req, res) => {
 };
 exports.getCategoryPage = async (req, res) => {
   try {
-    const { page, limit, offSet } = getPagination(req.query);
+    const { page, limit, offset } = getPagination(req.query);
 
     const category = await Category.findAndCountAll({
       limit,
-      offSet,
+      offset,
       order: [["createdAt", "DESC"]],
     });
 

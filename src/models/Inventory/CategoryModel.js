@@ -1,5 +1,6 @@
 const { DataTypes } = require("sequelize");
 const Sequelize = require("../../config/database");
+
 const Category = Sequelize.define(
   "Category",
   {

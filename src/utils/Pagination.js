@@ -3,8 +3,8 @@ const getPagination = (query) => {
   const limit = parseInt(query.limit) || 10;
   if (page < 1) page = 1;
   if (limit < 1) limit = 10;
-  const offSet = (page - 1) * limit;
-  return { page, limit, offSet };
+  const offset = (page - 1) * limit;
+  return { page, limit, offset };
 };
 
 const getPageMetaData = (page, limit, totalItems) => {

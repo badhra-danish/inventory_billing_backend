@@ -19,7 +19,7 @@ const SubCategory = sequelize.define(
       onDelete: "CASCADE",
       onUpdate: "CASCADE",
     },
-    categoryName: {
+    subCategoryName: {
       type: DataTypes.STRING(100),
       allowNull: false,
       unique: true,
